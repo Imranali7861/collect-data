@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f7;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    /* Background Image Properties */
+    background-image: url('hd.avif'); /* Apni image ka naam yahan likhein */
+    background-size: cover; /* Image card ko poora cover karegi */
+    background-position: center; /* Image ko card ke center mein rakhegi */
+    background-repeat: no-repeat; /* Image dohrai nahi jayegi */
+    
+    /* Baki Properties Jyon Ke Tyon */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(75, 74, 74);
+    width: 100%;
+    max-width: 400px;
+    
+    /* Zaroori: Text ko padhne ke liye, agar aapki image bahut bright hai, 
+       toh aap ek 'overlay' daal sakte hain, ya content ka background white kar sakte hain. */
+    
+    /* Option 1: Agar image dark hai, toh text color change karein */
+    color: rgb(253, 253, 253); /* Card ke andar ka sab text white ho jayega */
+}
+
+/* Agar aapke input field aur list item ke colors ko manage karna hai */
+#taskList li {
+    background-color: rgba(226, 226, 226, 0.9); /* List item ka background halka transparent white */
+}
+
+.input-section {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #fff2f2;
+    border-radius: 4px 0 0 4px;
+}
+
+#addTaskButton {
+    padding: 10px 15px;
+    background-color: #49f704;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #f0ebeb;
+    background-color: #e9ddddc0;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #383636;
+}
+
+.delete-btn {
+    background-color: #070606;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
